@@ -1,0 +1,279 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1.2rem;
+   font-family: "Roboto", sans-serif;
+
+}
+body {
+  background-color: #F5F1F0;
+  margin: 20px;
+}
+header {
+  background-color: #343a40;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  height: 100px;
+  align-items: center;
+  top: 0;
+  left: 0;
+  right: 0;
+  position: fixed;
+  z-index: 1000;
+   flex-direction: row;
+}
+.left-side {
+  display: flex;
+  align-items: center;
+  flex: 1fr;
+  gap: 15px;
+  margin-left: 40px;
+
+}
+.left-side img {
+  width: 80px;
+  height: 80px;
+  flex: 1fr;
+}
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex:1fr;
+  margin-right: 80px;
+ 
+}
+.right-side ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  justify-content: space-around;
+  align-items: center;
+  flex: 1fr;
+  margin: 0;
+}
+.right-side ul li {
+  margin: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+a:hover {
+  background-color: #f2f2f2;
+  border-radius: 5px;
+  color: #000000;
+}
+.right-side ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+.center-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 2fr;
+  width: 100%;
+  font-size: 20px;
+  font-weight: bold;
+  max-width: 600px;
+ min-width: 200px;
+}
+.center-side .btn-search {
+  background-color: #28a745;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  font-size: 20px;
+  transition: font-size 0.3s ease;
+}
+.btn-search:hover {
+  background-color: #218838;
+  font-size: 24px;
+}
+#search-bar::placeholder {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+}
+.center-side #search-bar {
+  flex: 1;
+  padding: 8px;
+  height: 50px;
+  font-size: 1rem;
+  font-size: 24px;
+  border: none;
+  border-radius: 5px;
+   flex-grow: 1;
+   font-family: "Roboto", sans-serif;
+    
+}
+.container {
+  display: flex;
+  background-color: #F5F1F0;
+  margin-top: 100px;
+}
+
+.products {
+  flex: 1;
+  display: grid;
+  grid-template-rows: auto;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.product-image {
+  width: 100%;
+  margin-bottom: 10px;
+  overflow: hidden;
+  
+}
+
+.product-image img {
+  width: 100%;
+  height: 200px;
+}
+.quantity {
+  display: flex;
+  padding: 5px;
+  margin-right: 10px;
+ 
+}
+button {
+  padding: 5px 5px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: block;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+input {
+ width: 70%;
+}
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info {
+  margin-bottom: 10px;
+}
+.info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+.cart {
+  min-width: 400px;
+  width: auto;
+  top: 20px;
+  right: 20px;
+   background-color: #F5F1F0;
+  border: 1px solid #ccc;
+  padding: 10px;
+
+  overflow-y: auto;
+}
+
+.cart h2 {
+  margin-bottom: 10px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 1fr 60px auto auto;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.item-name {   
+  white-space: normal; 
+  word-break: break-word;
+}
+.item-price{
+
+  margin: 0 15px;
+
+}
+.item-quantity {
+  text-align: center;
+}
+.remove-item {
+  background: red;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.clear-btn {
+  background-color: #dc3545;
+  margin-top: 10px;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.payment {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px 20px;
+  height: fit-content;
+}
+.card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: left;
+   text-align: left;
+}
+.card-details input {
+  padding: 8px;
+  width: 300px;
+  font-size: 1rem;
+}
+.pay-btn {
+  background-color: #414952;
+  margin-top: 10px;
+  color: white;
+  border: none;
+  padding: 10px 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  display: inline-block;
+}
+card-image {
+  width: fit-content;
+  height: fit-content;
+}
+card-image img {
+  width: 200px;
+  height: auto;
+}

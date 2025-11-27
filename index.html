@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+ <header>
+  <div class="left-side">
+    <img src="logo.png" alt="Logo" class="logo">
+    <h2>Shop</h2>
+  </div>
+  <div class="center-side">
+    <input type="text" id="search-bar" placeholder="Search products...">
+    <button class="btn-search">
+      <i class="fa fa-search"></i>
+      
+    </button>
+  </div>
+  <div class="right-side">
+    <ul>
+      <li><a href="#">home</a></li>
+      <li><a href="https://www.facebook.com/moussa.rb.2025/about">contact us</a></li>
+      <li><a href="#">basket</a></li>
+      <li><a href="#">About us</a></li>
+    </ul>
+  </div>
+  
+   
+</header>
+  
+  <div class="container">
+    <section class="products">
+
+    </section>
+  <section class="cart">
+    <h2>Your Cart</h2>
+    <div class="cart-items">
+     
+    </div>
+    <div class="cart-total"></div>
+    
+    <button class="checkout-btn"
+    onclick="
+     payNow();
+    "
+    >Pay</button>
+    <button class="clear-btn"
+    onclick="
+    clearCart();
+    "
+    >Clear</button>
+  </section>
+  </div>
+</body>
+</html>
